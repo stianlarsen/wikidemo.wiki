@@ -3,9 +3,14 @@ Confluence page - https://confluence.elkjop.com/display/CMS/ITDS.Payments
 
 ## Runtime status 
 
-Prod (3.1.3 - Since 2020-05-04 22:31:31) 
-Test
+Prod (3.1.3 - Since 2020-05-04 22:31:31 )Test  
 Dev 
+
+## Activity status
+
+## Source status
+
+
 
 ## Relevant (non-ITDS) people
 Armen Kirakosyan - <armen.kirakosyan@elkjop.no> (payment architect, ITRS, consultant)
